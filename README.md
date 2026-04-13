@@ -11,7 +11,7 @@
 ## 👋 About Me
 
 ```yaml
-name: "Alex"
+name: "Tanmay Chaudhari"
 location: "Pune, India"
 currently_working_on: "an awesome open source project"
 currently_learning: "Rust and system programming"
